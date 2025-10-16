@@ -1,0 +1,25 @@
+python --version
+pip install virtualenv
+virtualenv mlp_env
+mlp_env\Scripts\activate
+pip install tensorflow numpy matplotlib 
+pip install Pillow
+pip install streamlit
+pip freeze > requirements.txt
+streamlit run app.py
+
+
+git --version
+git init
+git add .  
+git commit -m "rede neuronal conjunto de datos MNIST para dígitos del 0 al 9"
+git remote add origin https://github.com/lfernandogh75/VIRTI02IA.git
+git push -u origin master  
+deactivate
+
+git clone https://github.com/lfernandogh75/VIRTI02IA.git 
+virtualenv mlp_env
+mlp_env\Scripts\activate
+pip install -r rqueriments.txt
+
+
