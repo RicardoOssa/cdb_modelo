@@ -1,5 +1,12 @@
 __pycache__
 cdb_env
-Datos\src\csv
+Datos
+CDB/src/predictions
+CDB/src/Results
+cdb_modelo.code-workspace
+CDB_Modelo.zip
 red.py
-
+CDB/src/validate_and_project_optionA.py
+CDB/Preprocesamiento
+requrements.txt
+CDB/datos_procesados_final.csv
